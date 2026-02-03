@@ -2,6 +2,7 @@ pip3 install -r requirements.txt
 
 create .env file with credentials:
 HELIUS_API_KEY
+
 TG_BOT_TOKEN (get using botfather)
 
 
@@ -16,5 +17,6 @@ Analyzes file with transactions and gives the most common amounts + time and dum
 
 **To run tg bot:**
 python smart_withdraw_bot.py  
+
 
 TG bot get grouped_blocks.json file and gives it to user
